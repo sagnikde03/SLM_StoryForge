@@ -35,6 +35,7 @@ def main() -> None:
         if args.arch == "gpt2":
             model_cfg.n_kv_head = model_cfg.n_head
             model_cfg.bias = True
+            model_cfg.qk_norm = False
     if args.max_steps is not None:
         train_cfg.max_steps = args.max_steps
     if args.device is not None:

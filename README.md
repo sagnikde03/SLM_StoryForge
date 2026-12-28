@@ -66,7 +66,7 @@ All commands below were verified locally on an Apple M2 (CPU, `torch 2.4.0`) usi
 | Best Val Loss (12-story fixture) | 4.4634 | 4.7292 | +0.2658 (overfits faster on 1,960 toks) |
 | KV-Cache / Token (FP16) | 2,048 B | 1,024 B | **-50.0%** |
 | KV-Cache Decode Speedup (64 new toks) | 2.05× | **2.54×** | — |
-| FP32 → INT8 Model Size (`qnnpack`) | 3.36 MB → 1.12 MB | 3.08 MB → 1.02 MB | **3.02× compression** |
+| FP32 → INT8 Model Size (`qnnpack`) | 3.36 MB → 1.12 MB | 3.08 MB → 1.02 MB | **3.02× compression** (size only; slower on CPU at this tiny scale) |
 
 ![Controlled Ablation](results/ablation_comparison.png)
 

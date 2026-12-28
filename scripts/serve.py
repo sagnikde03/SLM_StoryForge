@@ -263,7 +263,7 @@ $("genBtn").onclick = () => {
     if (ev.top_candidates) {
       $("cands").innerHTML = ev.top_candidates.map(c => {
         const pct = (c.prob * 100).toFixed(1);
-        const safe = c.token.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/\n/g,"\\n");
+        const safe = c.token.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\n/g,"\\n");
         return `<div class="cand"><span class="tok">${safe || "∅"}</span><div class="bar-bg"><div class="bar-fill" style="width:${pct}%"></div></div><span>${pct}%</span></div>`;
       }).join("");
     }

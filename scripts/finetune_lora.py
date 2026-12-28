@@ -9,6 +9,8 @@ import random
 import sys
 from pathlib import Path
 
+import torch
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
@@ -98,6 +100,17 @@ def main() -> None:
         tokenizer_path=args.tokenizer,
         title="Stage-2 LoRA Controlled Story SFT",
     )
+
+    # Export adapter and merged standalone checkpoint from the best validation checkpoint
+    best_ckpt_path = out_dir / "best.pt"
+    if best_ckpt_path.exists():
+        dev = next(model.parameters()).device
+        best_payload = torch.load(best_ckpt_path, map_location=dev, weights_only=True)
+        model.load_state_dict(best_payload["model_state_dict"])
+        print(
+            f"[lora] Loaded best checkpoint (step={best_payload.get('step')}, "
+            f"val_loss={best_payload.get('best_val_loss', float('nan')):.4f}) for export."
+        )
 
     # Save tiny adapter-only checkpoint AND merged standalone checkpoint
     adapter_path = out_dir / "lora_adapter.pt"
