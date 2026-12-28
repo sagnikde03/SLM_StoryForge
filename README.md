@@ -1,4 +1,4 @@
-# StoryForge-SLM
+# SLM_StoryForge
 
 **A modern, production-style Small Language Model (SLM) engineering suite built from scratch on `roneneldan/TinyStories`.**
 
