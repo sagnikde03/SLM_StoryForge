@@ -1,0 +1,140 @@
+{
+  "gpt2": {
+    "model_config": {
+      "arch": "gpt2",
+      "vocab_size": 512,
+      "block_size": 128,
+      "n_layer": 4,
+      "n_head": 4,
+      "n_kv_head": 4,
+      "n_embd": 128,
+      "multiple_of": 32,
+      "ffn_hidden_dim": null,
+      "dropout": 0.0,
+      "bias": true,
+      "qk_norm": false,
+      "rope_theta": 10000.0,
+      "rms_norm_eps": 1e-06,
+      "tie_embeddings": true
+    },
+    "params": {
+      "total": 875264,
+      "non_embedding": 793344,
+      "embedding": 81920,
+      "embedding_pct": 9.36,
+      "attention": 264192,
+      "mlp": 526848,
+      "norm": 2304,
+      "other": 0
+    },
+    "kv_bytes_per_tok_fp16": 2048,
+    "summary": {
+      "title": "smoke_cpu [GPT2]",
+      "arch": "gpt2",
+      "steps": 80,
+      "best_val_loss": 4.4634,
+      "best_val_ppl": 86.782,
+      "final_train_loss": 2.82321,
+      "final_val_loss": 4.4634,
+      "total_time_s": 5.31,
+      "total_tokens": 163840,
+      "avg_tokens_per_sec": 30851.7,
+      "checkpoint_best": "/Users/sagnik/.gemini/antigravity/scratch/storyforge-slm/runs/ablation/gpt2/best.pt",
+      "metrics_path": "/Users/sagnik/.gemini/antigravity/scratch/storyforge-slm/runs/ablation/gpt2/metrics.jsonl"
+    },
+    "kv_bench": {
+      "max_new_tokens": 64,
+      "runs": 2,
+      "no_cache_ms": 104.76,
+      "no_cache_tok_s": 610.89,
+      "kv_cache_ms": 51.09,
+      "kv_cache_tok_s": 1252.57,
+      "speedup_x": 2.05
+    },
+    "quant": {
+      "engine": "qnnpack",
+      "quantized_linear_layers": 16,
+      "fp32_size_mb": 3.356,
+      "int8_size_mb": 1.117,
+      "compression_ratio_x": 3.0,
+      "size_reduction_pct": 66.7,
+      "fp32_ms": 38.46,
+      "fp32_tok_s": 1248.68,
+      "int8_ms": 235.79,
+      "int8_tok_s": 203.59,
+      "decode_speedup_x": 0.16,
+      "fp32_ppl": 86.244,
+      "int8_ppl": 85.12,
+      "ppl_delta": -1.124
+    }
+  },
+  "llama": {
+    "model_config": {
+      "arch": "llama",
+      "vocab_size": 512,
+      "block_size": 128,
+      "n_layer": 4,
+      "n_head": 4,
+      "n_kv_head": 2,
+      "n_embd": 128,
+      "multiple_of": 32,
+      "ffn_hidden_dim": null,
+      "dropout": 0.0,
+      "bias": false,
+      "qk_norm": true,
+      "rope_theta": 10000.0,
+      "rms_norm_eps": 1e-06,
+      "tie_embeddings": true
+    },
+    "params": {
+      "total": 804224,
+      "non_embedding": 738688,
+      "embedding": 65536,
+      "embedding_pct": 8.15,
+      "attention": 197376,
+      "mlp": 540672,
+      "norm": 640,
+      "other": 0
+    },
+    "kv_bytes_per_tok_fp16": 1024,
+    "summary": {
+      "title": "smoke_cpu [LLAMA]",
+      "arch": "llama",
+      "steps": 80,
+      "best_val_loss": 4.72923,
+      "best_val_ppl": 113.208,
+      "final_train_loss": 1.31323,
+      "final_val_loss": 4.72923,
+      "total_time_s": 11.35,
+      "total_tokens": 163840,
+      "avg_tokens_per_sec": 14434.5,
+      "checkpoint_best": "/Users/sagnik/.gemini/antigravity/scratch/storyforge-slm/runs/ablation/llama/best.pt",
+      "metrics_path": "/Users/sagnik/.gemini/antigravity/scratch/storyforge-slm/runs/ablation/llama/metrics.jsonl"
+    },
+    "kv_bench": {
+      "max_new_tokens": 64,
+      "runs": 2,
+      "no_cache_ms": 238.31,
+      "no_cache_tok_s": 268.55,
+      "kv_cache_ms": 93.77,
+      "kv_cache_tok_s": 682.56,
+      "speedup_x": 2.54
+    },
+    "quant": {
+      "engine": "qnnpack",
+      "quantized_linear_layers": 28,
+      "fp32_size_mb": 3.084,
+      "int8_size_mb": 1.02,
+      "compression_ratio_x": 3.02,
+      "size_reduction_pct": 66.9,
+      "fp32_ms": 71.72,
+      "fp32_tok_s": 669.43,
+      "int8_ms": 458.38,
+      "int8_tok_s": 104.72,
+      "decode_speedup_x": 0.16,
+      "fp32_ppl": 112.958,
+      "int8_ppl": 112.475,
+      "ppl_delta": -0.483
+    }
+  }
+}

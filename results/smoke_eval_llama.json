@@ -1,0 +1,76 @@
+{
+  "checkpoint": "runs/ablation/llama/best.pt",
+  "arch": "llama",
+  "device": "cpu",
+  "params": {
+    "total": 804224,
+    "non_embedding": 738688,
+    "embedding": 65536,
+    "embedding_pct": 8.15,
+    "attention": 197376,
+    "mlp": 540672,
+    "norm": 640,
+    "other": 0
+  },
+  "perplexity": {
+    "val_loss": 4.71855,
+    "perplexity": 112.006
+  },
+  "kv_cache_benchmark": {
+    "max_new_tokens": 40,
+    "runs": 2,
+    "no_cache_ms": 85.37,
+    "no_cache_tok_s": 468.58,
+    "kv_cache_ms": 76.63,
+    "kv_cache_tok_s": 521.95,
+    "speedup_x": 1.11
+  },
+  "generation_quality": {
+    "num_prompts": 6,
+    "distinct_1": 0.7778,
+    "distinct_2": 1.0,
+    "distinct_3": 1.0,
+    "rep_4gram_rate": 0.0,
+    "eos_stop_rate": 0.3333,
+    "avg_new_tokens": 36.17,
+    "avg_tokens_per_sec": 558.52,
+    "samples": [
+      {
+        "prompt": "Once upon a time, there was a little",
+        "completion": " boezed his bed fenceowerer rano kind out a wating Zoe yamp. A diick and drin dr",
+        "new_tokens": 40,
+        "hit_eos": false
+      },
+      {
+        "prompt": "One sunny morning, a brave puppy",
+        "completion": " and tould secful pine tir h sand.",
+        "new_tokens": 17,
+        "hit_eos": true
+      },
+      {
+        "prompt": "In a cozy house near the forest,",
+        "completion": " from the ba underful hounded his hid. very saick on the fgon flew down very sam a blueon f",
+        "new_tokens": 40,
+        "hit_eos": false
+      },
+      {
+        "prompt": "Mia found a shiny magic",
+        "completion": " a yooommang a gent. \"Lebrewed Pet, helight, and fisteneds of theose as a",
+        "new_tokens": 40,
+        "hit_eos": false
+      },
+      {
+        "prompt": "The little duck swam across the",
+        "completion": " scarffould iting for bowiling bees. They waved paint, his mosty little wooden bre drew.",
+        "new_tokens": 40,
+        "hit_eos": true
+      },
+      {
+        "prompt": "Every night, a curious owl watched the",
+        "completion": " big loet. Sheave and in the garden for the y ri out of the tall sad. Mioret dadlight, tog the his ",
+        "new_tokens": 40,
+        "hit_eos": false
+      }
+    ]
+  }
+}

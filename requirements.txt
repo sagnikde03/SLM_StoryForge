@@ -1,0 +1,11 @@
+# Core runtime (zero extra heavy dependencies required for smoke tests, UI, and tests)
+torch>=2.1.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Optional for full HuggingFace TinyStories download, GPT-2 baseline tokenizer, and fast Rust BPE training
+# Install with: pip install -e ".[data]"
+# datasets>=2.16.0
+# tiktoken>=0.6.0
+# tokenizers>=0.19.0
+# tqdm>=4.66.0

@@ -1,0 +1,36 @@
+{
+  "name": "smoke_cpu",
+  "description": "Fast CPU/local config for ablation verification, CI, and interactive demos.",
+  "model": {
+    "arch": "llama",
+    "vocab_size": 512,
+    "block_size": 128,
+    "n_layer": 4,
+    "n_head": 4,
+    "n_kv_head": 2,
+    "n_embd": 128,
+    "multiple_of": 32,
+    "dropout": 0.0,
+    "bias": false,
+    "qk_norm": true,
+    "rope_theta": 10000.0,
+    "rms_norm_eps": 1e-6,
+    "tie_embeddings": true
+  },
+  "train": {
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "max_steps": 160,
+    "eval_interval": 40,
+    "eval_steps": 8,
+    "log_interval": 20,
+    "learning_rate": 1.5e-3,
+    "min_lr": 1.5e-4,
+    "warmup_steps": 20,
+    "weight_decay": 0.05,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "grad_clip": 1.0,
+    "seed": 42
+  }
+}

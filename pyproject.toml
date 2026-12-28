@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "storyforge-slm"
+version = "0.1.0"
+description = "Modern Small Language Model (SLM) engineering suite built from scratch on TinyStories: GPT-2 vs Llama-style (RoPE, RMSNorm, SwiGLU, GQA, QK-Norm), custom BPE, LoRA controlled SFT, KV-cache inference, INT8 quantization, and evaluation."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.1.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+data = [
+    "datasets>=2.16.0",
+    "tiktoken>=0.6.0",
+    "tokenizers>=0.19.0",
+    "tqdm>=4.66.0",
+]
+dev = [
+    "pytest>=7.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

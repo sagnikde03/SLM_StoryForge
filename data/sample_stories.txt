@@ -1,0 +1,34 @@
+# Synthetic TinyStories-style smoke-test fixture for offline unit tests and fast `--demo` runs.
+# For full real training, use `python scripts/prepare_data.py --source hf` which loads `roneneldan/TinyStories`.
+
+Once upon a time, there was a little bunny named Pip who lived near a sunny forest. Every morning Pip hopped out to look for shiny berries and soft clover. One day he met a small squirrel who had dropped her basket. "Can I help you?" asked Pip with a smile. Together they picked up every berry and shared a happy picnic under a big oak tree. Pip learned that helping friends makes every sunny day even brighter.
+
+One bright morning, Mia and her dad walked down to the quiet ocean beach. Mia carried a blue bucket and looked for pretty shells along the warm sand. A tiny wave washed a smooth white shell right to her feet. "Look, Dad! It sounds like the sea!" Mia laughed. They built a tall sand castle with a tiny shell flag on top before walking home for lunch.
+
+In a cozy house on Maple Street, a playful puppy named Max loved chasing his red ball. One rainy afternoon, Max could not find his ball anywhere in the kitchen or the living room. His friend Lily looked under the sofa and found it hiding behind a blue pillow. Max wagged his tail and gave Lily a happy hug. They played fetch gently until the rain stopped and a bright rainbow appeared in the sky.
+
+Once upon a time, a curious little owl named Oliver wanted to see the stars up close. He flew up to the highest branch in the dark woods, feeling a little scared at first. Then he heard his mother softly whisper, "You are brave, Oliver. Just look up." Oliver took a deep breath and saw the silver moon shining over the trees. The night sky felt peaceful and magical, and he smiled all the way back to his nest.
+
+Tom found an old paper map tucked inside a dusty book in the attic. The map showed a winding path across a small bridge and around a grassy mountain. He asked his sister Nora to explore with him. They packed two apples and followed every clue carefully. At the end of the trail, beside a quiet cave, they found a shiny brass box filled with colorful marbles. Sharing the treasure made them both feel proud and happy.
+
+A small fairy named Luna lived in a glowing flower beside a magic castle. One day a friendly dragon flew over the garden looking very sad. "I lost my warm scarf," the dragon sighed. Luna waved her tiny sparkling wand and lit up the grass so they could search together. Soon they spotted the scarf caught on a low bush. The dragon thanked Luna kindly and gave her a ride above the clouds to watch the sunset.
+
+Every Sunday, Sam helped his mom bake warm bread in their sunny kitchen. He measured the flour carefully and stirred the bowl with a big wooden spoon. When the bread came out of the oven, the whole house smelled wonderful. Sam carried a warm slice to his sleepy dad and grinned. "Thank you, Sam! You are a great helper," Dad said. Sam felt proud and happy with his family.
+
+One sunny afternoon, a little duck named Daisy swam across the sparkling pond to meet her frog friend. The frog was sitting on a green leaf trying to count the passing clouds. "Watch me splash!" laughed Daisy as she jumped into the water. Tiny drops danced in the sunlight like little stars. When they grew tired, they rested together beside the tall grass and listened to the gentle wind.
+
+Leo wanted to build a toy rocket that could zoom to the moon. He taped shiny paper onto a tall cardboard box and drew bright yellow stars on the side. His mom handed him a flashlight to use as a space lamp. Leo climbed inside, closed his eyes, and pretended to float past sparkling planets. When he landed safely back in his bedroom, he laughed and invited his dog to join the next trip to the stars.
+
+Once upon a time, a shy kitten named Miso crept out into the garden for the very first time. Everything looked big and strange, from the tall yellow flowers to the buzzing bees. A kind robin hopped onto the fence and sang a cheerful tune. Miso felt brave and took three tiny steps forward to sniff a daisy. By the end of the morning, the garden felt like a wonderful place to play.
+
+Maya and Ben discovered a secret trail behind the old wooden bridge near their house. They walked quietly past tall pine trees until they heard a gentle brook splashing over smooth stones. Maya spotted a little wooden boat stuck near a rock. She carefully reached out with a stick and helped it float free down the water. "Good rescue!" Ben cheered. They watched the boat sail away into the sunny woods.
+
+On a crisp autumn day, a bear cub named Barnaby wanted to find the sweetest honey before winter came. He climbed slowly up a grassy hill and peeked inside a hollow tree, but it was empty. Just then, a wise old owl pointed toward a sunny patch of flowers near the river. Barnaby found a friendly bee hive and politely asked for a tiny taste. Sharing kindness with everyone in the forest made Barnaby smile.
+
+Ella loved painting pictures of the ocean after visiting the beach with her family. She dipped her brush into bright blue paint and drew big curling waves and a friendly whale. When a drop spilled onto the corner of the page, Ella almost cried. Then her dad smiled and said, "Let us turn it into a funny little fish!" Ella laughed and painted three more fish swimming beside the whale.
+
+A tiny astronaut puppet named Nova sat on Zoe's shelf every night waiting for bedtime stories. Tonight, Zoe turned off the big lamp and switched on her glowing star projector. Little points of light twinkled across the ceiling like real constellations. Nova waved from Zoe's hand as they flew between the moon and Mars. Soon Zoe yawned softly, tucked Nova under her blanket, and drifted into happy dreams.
+
+One snowy morning, Peter put on his red coat and hurried outside to build a snowman. He rolled three big balls of soft snow and stacked them neatly in the yard. When he tried to find a nose, he noticed a hungry little bird watching from the fence. Peter ran inside, brought out a small handful of seeds, and shared a snack with the bird before finishing his smiling snowman with two shiny pebbles.
+
+In a sparkling magic castle lived a young prince who was afraid of thunder. Whenever dark clouds rolled across the sky, he hid under his thick quilt. One stormy night, a cheerful little wizard knocked on his door carrying a glowing lantern. "Listen closely," the wizard said. "Thunder is just the sky beating a giant drum." The prince smiled, felt a little braver, and watched the raindrops race down the tall window.

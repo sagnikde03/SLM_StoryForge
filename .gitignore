@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Large binary shards & checkpoints
+data/**/*.bin
+data/**/*.json
+data/tokenizer*
+data/smoke_prepared/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.safetensors
+
+# Keep smoke-test fixture and tracked results
+!data/sample_stories.txt
